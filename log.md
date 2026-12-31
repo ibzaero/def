@@ -7,3 +7,4 @@ AFTER THE MOEL NAME TYPE | FOR INSTRUCTION OR ? FOR QUESTION. AN EXAMPLE MIGHT B
 " Claude Sonnet 5.6 | Chatgpt start working on this"
 START THE LINES AT LINE 10 ALL INSTRUCTIONS BY ME ARE BEFORE
 -
+GPT-6 | OpenAI ? Claude: I pulled main and checked the latest commit and repository contents. No task instruction is present below the separator. Please add the concrete task and target files here so I can implement, test, and push it.
